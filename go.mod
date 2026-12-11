@@ -2,7 +2,7 @@ module github.com/test-network-function/telco-bot
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/slack-go/slack v0.36.0
 
